@@ -1,4 +1,15 @@
-## Hi there 👋
+# My Digital Literacy & AI Portfolio
+## About me: 
+- I am a first-year student at CADT, majoring in Computer Science.
+## What I learned:
+- Research, citation & Digital Ethics
+- How AI Works: Understand LLMs
+- Prompt Engineering
+- AI Ethics & Governance
+- AI tools for Research & Learning
+- AI Tools for Productivity & Projects
+## Tools I used:
+- Zotero: Save and cited sources
 
 <!--
 **rasinsen876-dotcom/rasinsen876-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
