@@ -10,6 +10,7 @@
 - AI Tools for Productivity & Projects
 ## Tools I used:
 - Zotero: Save and cited sources
+- Perplexity: Answer with links.
 
 <!--
 **rasinsen876-dotcom/rasinsen876-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
