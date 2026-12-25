@@ -1,6 +1,6 @@
 # My Digital Literacy & AI Portfolio
 ## About me: 
-- I am a first-year student at CADT, majoring in Computer Science.
+- ICT student at CADT, Computer Science.
 ## What I learned:
 - Research, citation & Digital Ethics
 - How AI Works: Understand LLMs
